@@ -21,3 +21,7 @@ GTAGS
 *.swp
 *.patch
 *.gcov
+
+# launch-project Node contract tests
+node_modules/
+graphify-out/
