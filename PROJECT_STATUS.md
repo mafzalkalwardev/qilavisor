@@ -13,8 +13,8 @@ live: skipped
 - [x] 6 review — done (npm test green, PRD criteria partially met; #1 open)
 - [x] 7 media — done (logo.svg; workflow PNG deferred)
 - [x] 8 readme — done
-- [ ] 9 ship — tag pending
-- [ ] 10 closeout
+- [x] 9 ship — done — release v0.1.0 on qilavisor-dev
+- [x] 10 closeout — done — graphify skipped (gsd-tools package.json missing locally); #1 left open for WSL verify
 
 ## Notes
 
